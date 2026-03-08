@@ -1,0 +1,39 @@
+body {
+background-color: mistyrose;
+color: black;
+font-family: Arial, sans-serif;
+margin: 6px;
+padding: 6px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+#section {
+color: blue;
+font-family: Verdana, sans-serif;
+border-style: solid;
+border-image: url("https://dl.dropbox.com/s/v8iy6a8feyq041p/blue%20ver.png") 9 fill round;
+margin: 5px;
+border-radius: 4px;
+border-width: 7px;
+width: fit-content;
+}
+
+#img{
+border-style: solid;
+border-image: url("https://dl.dropbox.com/s/v8iy6a8feyq041p/blue%20ver.png") 9 fill round;
+border-width: 7px;
+width: fit-content;
+margin: 80px;
+}
+
+.main {
+color: darkgreen;
+border-style: solid;
+border-image: url("https://dl.dropbox.com/s/v8iy6a8feyq041p/blue%20ver.png") 9 fill round ;
+border-width: 7px;
+border-radius: 4px;
+width: fit-content;
+margin: 80px;
+} 
